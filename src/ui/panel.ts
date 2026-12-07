@@ -536,7 +536,7 @@ function rulesView(): HTMLElement[] {
           setSpecWhole(s);
         },
       },
-      svg(icons.again),
+      svg(icons.reset),
       t('rules.reset'),
     ),
   );

@@ -137,3 +137,7 @@ A tag `vX.Y.Z` runs `.github/workflows/release.yml`: it checks that the versions
 ## Support
 
 If you find Dice Roller useful, you can support its development: https://donatello.to/MicsGame
+
+## Licences
+
+Interface icons are from [Lucide](https://lucide.dev) (ISC, see [third_party/LUCIDE-LICENSE.txt](third_party/LUCIDE-LICENSE.txt)).

@@ -157,7 +157,7 @@ function build(): HTMLElement[] {
   // Updates
   out.push(h('div', { class: 'section-title' }, t('settings.updates')));
   const status = h('div', { class: 'hint' }, statusText());
-  const checkBtn = h('button', { class: 'btn small', disabled: state.updateStatus === 'checking', onclick: () => void checkUpdates() }, svg(icons.again), t('settings.updates.now'));
+  const checkBtn = h('button', { class: 'btn small', disabled: state.updateStatus === 'checking', onclick: () => void checkUpdates() }, svg(icons.refresh), t('settings.updates.now'));
   const updBtn =
     state.updateStatus === 'available'
       ? h('button', { class: 'btn primary small', onclick: () => void applyUpdate() }, svg(icons.download), t('update.btn'))
